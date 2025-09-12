@@ -1,0 +1,12 @@
+# 对象存储配置（需要从腾讯云获取）
+cos:
+  client:
+    host: https://picture-1376619327.cos.ap-guangzhou.myqcloud.com
+    secretId: AKIDpeGhuwmP2LagaP4byBF9sQr7C6rRnvqa
+    secretKey: by74oMgmiQvFLFwQgjbHoFVfhV7ey4xf
+    region: ap-guangzhou
+    bucket: picture-1376619327
+
+
+
+
