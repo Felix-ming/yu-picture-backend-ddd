@@ -31,3 +31,26 @@ build/
 
 ### VS Code ###
 .vscode/
+# --- auto-added by gh-upload ---
+node_modules/
+target/
+dist/
+build/
+out/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+*.7z
+*.jar
+*.war
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
